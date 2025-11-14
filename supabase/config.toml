@@ -1,0 +1,10 @@
+project_id = "fupdcciqapbmmrybkrzy"
+
+[functions.n8n-proxy]
+verify_jwt = false
+
+[functions.chat]
+verify_jwt = false
+
+[functions.generate-divine-marcos]
+verify_jwt = false
